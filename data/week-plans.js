@@ -520,4 +520,70 @@ window.WEEK_PLANS = [
     }
   ]
 }
+,
+{
+  "week": 19,
+  "blockWeekLabel": "AEROBIC REBUILD · B WEEK 6 · NOV 30–DEC 6, 2026",
+  "title": "Consolidate aerobic work and control threshold — B Week 6",
+  "focus": "B Week 6: consolidate lower-intensity aerobic work; retain three lifting exposures, a single hard lower-body day on Tuesday, Wednesday exclusively low impact, Thursday medium-long easy with optional controlled uphill strides, Friday upper plus one easy aerobic option, Saturday easy long run and Sunday full rest. No progression until effort, lifting and tissue response are documented.",
+  "statusNote": "Training Log Nov 23–28 records 6.23 + 9.03 + 6.04 + 6.03 + 10.01 = 37.34 mi across five documented days (Daily Log 37.2 rounded). Friday Nov 27 and Sunday Nov 29 are unrecorded, not confirmed rest. Nov 24: 9.03 mi in 77:44, average HR 138, four one-mile faster segments at 5:40, 5:51, 6:14, 6:14 with walking recoveries; not verified threshold RPE or sprint exposure. Nov 25: 6.04 mi plus 25 min bike/row, not the planned low-impact-only day. Nov 26: 6.03 mi, 47:52, HR 128. Nov 28: 10.01 mi in 83:04, 8:18/mi, HR 123 (max 140), a substantially easier cardiovascular profile than Nov 21 (HR 147, 7:25/mi). Current readiness, strength doses, sprint tolerance and tissue ratings are undocumented. No newer project report was found. Hold quality dose and long-run duration; avoid chasing missing mileage.",
+  "days": [
+    {
+      "day": "Mon",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper A + easy run",
+      "detail": "One training window, lift first; no running intensity before Tuesday.",
+      "volume": "14 upper sets + 40–45 min easy run"
+    },
+    {
+      "day": "Tue",
+      "type": "High",
+      "status": "Readiness-gated",
+      "title": "Controlled threshold + primary strength",
+      "detail": "Only two-a-day and hard lower-body day. No pace chasing after Nov 24 fast miles.",
+      "volume": "3 × 6 min threshold RPE 6–7 / 2 min jog; PM controlled strength"
+    },
+    {
+      "day": "Wed",
+      "type": "Recovery",
+      "status": "Planned",
+      "title": "Low-impact aerobic recovery",
+      "detail": "Bike or elliptical only. Do not add running as on Nov 25.",
+      "volume": "45–50 min easy bike/elliptical RPE 2–3"
+    },
+    {
+      "day": "Thu",
+      "type": "Medium",
+      "status": "Readiness-gated",
+      "title": "Medium-long easy run + optional hill strides",
+      "detail": "Aerobic volume first; hills only with fully green tissues, then walk to finish.",
+      "volume": "65–70 min easy + up to 4 × 8 sec uphill strides"
+    },
+    {
+      "day": "Fri",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper B + easy aerobic",
+      "detail": "Lift first in same window; prefer low-impact if Tuesday/Thursday fatigue remains.",
+      "volume": "16 upper sets + 35–40 min easy run OR 45–50 min easy bike"
+    },
+    {
+      "day": "Sat",
+      "type": "Aerobic volume",
+      "status": "Readiness-gated",
+      "title": "Long genuinely easy run",
+      "detail": "Match Nov 28 easy effort, not a pace target. No progression or fast finish.",
+      "volume": "75–80 min easy RPE 2–3; amber 60–65 min"
+    },
+    {
+      "day": "Sun",
+      "type": "Recovery",
+      "status": "Locked",
+      "title": "Full rest + review",
+      "detail": "No make-up work. Record actual sessions and readiness before next A week.",
+      "volume": "Full rest"
+    }
+  ]
+}
 ];

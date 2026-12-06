@@ -42,7 +42,8 @@ const overrideSources = [
 "data/current-athlete-state-2026-11-09.js",
 "data/current-athlete-state-2026-11-16.js",
 "data/current-athlete-state-2026-11-23.js",
-"data/current-athlete-state-2026-11-30.js"
+"data/current-athlete-state-2026-11-30.js",
+"data/current-athlete-state-2026-12-07.js"
 ];
 const loadSequentially = (index = 0) => {
 if (index >= overrideSources.length) {

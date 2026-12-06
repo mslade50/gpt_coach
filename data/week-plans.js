@@ -585,5 +585,70 @@ window.WEEK_PLANS = [
       "volume": "Full rest"
     }
   ]
+},
+{
+  "week": 20,
+  "blockWeekLabel": "AEROBIC REBUILD · A WEEK 7 · DEC 7–13, 2026",
+  "title": "Re-establish consistency and retain speed — A Week 7",
+  "focus": "Provisional consolidation after sparse records. One readiness-gated high day, three lifting exposures, Wednesday non-impact, Thursday subthreshold only with verified recent tolerance, Saturday conservative endurance. No forced progression.",
+  "statusNote": "Training Log Nov 30–Dec 6 contains only two documented runs: Nov 30, 6.12 mi in 51:58 (8:30/mi, HR 137); Dec 3, 6.10 mi in 48:42 (7:59/mi, HR 132) plus 20 min bike/row. Total documented running 12.22 mi / 100:40; Daily Log rounds to 12.2 mi. Dec 1–2 and Dec 4–6 are blank; not verified rest or missed training. No recent threshold, sprint, strength, sleep, readiness or tissue ratings are recorded. Last verified long run Nov 28: 10.01 mi in 83:04, HR 123. No newer project report located. Do not assume prior planned sessions occurred. Default to ~100 min running or less, restore frequency carefully, and use low impact for additional easy aerobic work. Longer options require actual intervening completed training and green recovery.",
+  "days": [
+    {
+      "day": "Mon",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper A + easy run",
+      "detail": "One window, lower lifting dose, easy running.",
+      "volume": "10 upper sets + 25–30 min easy"
+    },
+    {
+      "day": "Tue",
+      "type": "High (conditional)",
+      "status": "Readiness-gated",
+      "title": "Speed retention + primary strength",
+      "detail": "Only planned double; default no speed unless green; full flying reps require verified recent tolerance.",
+      "volume": "Green: 2 × 20 m controlled; full option 3 accel + 2 fly; PM lift"
+    },
+    {
+      "day": "Wed",
+      "type": "Recovery",
+      "status": "Planned",
+      "title": "Low-impact aerobic recovery",
+      "detail": "No running.",
+      "volume": "35–40 min bike/elliptical"
+    },
+    {
+      "day": "Thu",
+      "type": "Medium (conditional)",
+      "status": "Readiness-gated",
+      "title": "Controlled subthreshold aerobic",
+      "detail": "Default easy; quality only with verified recent training and recovery; no lifting.",
+      "volume": "30–35 min easy OR 2 × 6 min RPE 5–6 (40 min total)"
+    },
+    {
+      "day": "Fri",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper B + easy aerobic",
+      "detail": "One window; low impact default.",
+      "volume": "12 upper sets + 30–40 min bike OR conditional 20–25 min easy run"
+    },
+    {
+      "day": "Sat",
+      "type": "Aerobic volume",
+      "status": "Readiness-gated",
+      "title": "Long easy aerobic anchor",
+      "detail": "Hold running budget; longer option needs actual recent long-run tolerance.",
+      "volume": "35–45 min easy; conditional 60–65 min"
+    },
+    {
+      "day": "Sun",
+      "type": "Recovery",
+      "status": "Locked",
+      "title": "Full rest + review",
+      "detail": "No make-up work.",
+      "volume": "Full rest"
+    }
+  ]
 }
 ];

@@ -651,4 +651,70 @@ window.WEEK_PLANS = [
     }
   ]
 }
+,
+{
+  "week": 21,
+  "blockWeekLabel": "AEROBIC REBUILD · B WEEK 8 · DEC 14–20, 2026",
+  "title": "Rebuild running frequency without assuming recovery — B Week 8",
+  "focus": "Provisional re-entry: three reduced lifting exposures; Tuesday is the only planned double/high lower-body day and threshold is conditional. Wednesday low impact, Thursday easy with full B format only if recent endurance verified, Friday low-impact default, Saturday easy, Sunday rest. Default re-entry if recent running cannot be confirmed: 65–75 min maximum running across Mon/Thu/Sat, with no Tuesday running or Friday impact; use less or none if not tolerated. This is a ceiling, not a quota. If actual recent training is known, cap total run minutes at the last genuinely completed, comparable week and do not add intensity or mileage simultaneously. If no running actually occurred last week, use the lower end and walk/run as needed; no threshold or hills.",
+  "statusNote": "Training Log and Daily Log, reviewed Dec 13: Dec 7–13 have one documented session, Dec 11 bike/row 39 min, with no running distance recorded. Dec 7–10 and Dec 12–13 are blank, not verified rest. Last documented runs: Nov 30 6.12 mi / 51:58 (HR 137); Dec 3 6.10 mi / 48:42 (HR 132) plus 20 min bike/row. Last documented long run Nov 28 10.01 mi / 83:04 (HR 123). No recent strength, threshold, sprint, sleep, readiness or tissue ratings are documented. No newer accessible project report was found. Do not infer an injury, detraining, or completed training from blanks.",
+  "days": [
+    {
+      "day": "Mon",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper A + short easy run",
+      "detail": "One window, upper first. Re-entry rather than catch-up.",
+      "volume": "10 upper sets + 20–25 min easy; 20 min default"
+    },
+    {
+      "day": "Tue",
+      "type": "High (conditional)",
+      "status": "Readiness-gated",
+      "title": "Controlled threshold + primary strength",
+      "detail": "Only planned two-a-day. Threshold is NOT default while recent running is unverified.",
+      "volume": "AM 25–30 min easy bike default; green verified 2 × 6 min threshold; PM strength"
+    },
+    {
+      "day": "Wed",
+      "type": "Recovery",
+      "status": "Planned",
+      "title": "Low-impact recovery",
+      "detail": "No running, intervals, or lifting.",
+      "volume": "25–35 min easy bike/elliptical"
+    },
+    {
+      "day": "Thu",
+      "type": "Medium (conditional)",
+      "status": "Readiness-gated",
+      "title": "Medium-long easy run + optional hill strides",
+      "detail": "Full B format only with verified recent endurance. No lifting. Hills omitted by default.",
+      "volume": "20–25 min easy default; verified 65–70 min + optional 4 × 8 sec hills"
+    },
+    {
+      "day": "Fri",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper B + easy aerobic",
+      "detail": "One window, lift first; bike default.",
+      "volume": "12 upper sets + 25–30 min easy bike OR verified 20–25 min easy run"
+    },
+    {
+      "day": "Sat",
+      "type": "Aerobic volume",
+      "status": "Readiness-gated",
+      "title": "Easy long-run anchor — re-entry",
+      "detail": "Longer only if verified recent endurance; no faster finish.",
+      "volume": "25–30 min easy default; conditional 60–75 min"
+    },
+    {
+      "day": "Sun",
+      "type": "Recovery",
+      "status": "Locked",
+      "title": "Full rest + weekly review",
+      "detail": "No make-up work.",
+      "volume": "Full rest"
+    }
+  ]
+}
 ];

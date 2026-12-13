@@ -3158,7 +3158,7 @@ window.SESSION_PLANS = {
   },
   "w21d2": {
     "purpose": "Controlled threshold + primary strength",
-    "duration": "AM 25–30 min default / 37–45 min run if eligible; PM 35–50 min, separated by 4–6 h",
+    "duration": "AM 25–30 min default / 36–39 min or 44–47 min run if eligible; PM 35–50 min, separated by 4–6 h",
     "volume": "AM 25–30 min easy bike default; green verified 2 × 6 min threshold; PM strength",
     "footwear": "Bike shoes or cushioned trainers; flat dry route/treadmill; stable lifting shoes",
     "note": "B week. Do not use older fast splits as current pace targets. No sprinting; no compensatory threshold if missing.",
@@ -3296,7 +3296,7 @@ window.SESSION_PLANS = {
   },
   "w21d4": {
     "purpose": "Medium-long easy run + optional hill strides",
-    "duration": "20–25 min default; 65–70 min run + up to ~10 min stride/walk block only when eligible",
+    "duration": "20–25 min default; 65–70 min run + approximately 10–15 min stride/walk block only when eligible",
     "volume": "20–25 min easy default; verified 65–70 min + optional 4 × 8 sec hills",
     "footwear": "Cushioned trainers; flat dry route or treadmill; gentle dry uphill only for eligible strides",
     "note": "Easy aerobic work first; no extra jogging after hills. A-week maximum velocity is a distinct stimulus and is not replaced by hills.",

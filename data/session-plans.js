@@ -3520,4 +3520,445 @@ window.SESSION_PLANS = {
       }
     ]
   }
+,
+
+  "w22d1": {
+    "purpose": "Upper A + short easy run",
+    "duration": "45–60 min",
+    "volume": "10 upper sets + 15 min easy run",
+    "footwear": "Gym shoes; cushioned trainers, flat dry route or treadmill",
+    "note": "Do not assume December 18 was followed by full recovery.",
+    "blocks": [
+      {
+        "name": "Readiness and Upper A",
+        "items": [
+          {
+            "id": "a22d1-1-1",
+            "name": "Gate",
+            "dosage": "Before each session, assess sleep/energy, normal walking/stairs, calf/Achilles/foot, hamstrings, adductors, and prior next-morning response. Green = normal mechanics, no new or increasing focal symptoms, ordinary recovery and verified relevant tolerance. Unknown is not green for fast or heavy work. Amber (unusual fatigue, poor sleep, stiffness or uncertain tolerance): reduce or substitute easy bike/rest; no fast running or heavy lower lift. Red (sharp/worsening pain, altered gait, illness or marked fatigue): stop/rest; seek assessment for persistent symptoms. Chest pain, faintness or unusual shortness of breath: stop and seek urgent assessment as appropriate."
+          },
+          {
+            "id": "a22d1-1-2",
+            "name": "Warm-up and load",
+            "dosage": "5 min easy movement and 2–3 ramp sets before first main lifts. Start at 70–80% of latest successful working load, not 1RM, if known; otherwise choose load in warm-up to reach RPE 5–6 (4–5 reps in reserve). No old PR-based loading, failure, grinders or testing; reduce further after a layoff."
+          },
+          {
+            "id": "a22d1-1-3",
+            "name": "Incline barbell bench",
+            "dosage": "3 × 6–8 @ RPE 5–6; 2 min rest. Prior 145 lb × 8 × 3 at RPE 7.5–9 is historical, not a target."
+          },
+          {
+            "id": "a22d1-1-4",
+            "name": "Chest-supported row",
+            "dosage": "3 × 8 @ RPE 5–6; 90–120 sec."
+          },
+          {
+            "id": "a22d1-1-5",
+            "name": "Neutral-grip DB press",
+            "dosage": "2 × 10 @ RPE 5–6; 90 sec."
+          },
+          {
+            "id": "a22d1-1-6",
+            "name": "Neutral pulldown",
+            "dosage": "2 × 10 @ RPE 5–6; 90 sec."
+          }
+        ]
+      },
+      {
+        "name": "Easy aerobic",
+        "items": [
+          {
+            "id": "a22d1-2-1",
+            "name": "Default",
+            "dosage": "Immediately after lift: 15 min easy RPE 2–3, first 5 min very gentle; optionally 3 × (4 min jog + 1 min walk)."
+          },
+          {
+            "id": "a22d1-2-2",
+            "name": "Verified running option",
+            "dosage": "25–35 min only if actual comparable recent running and recovery are verified, within weekly budget."
+          },
+          {
+            "id": "a22d1-2-3",
+            "name": "Amber/red",
+            "dosage": "20 min easy bike instead if impact uncertain; reduce lifting to one set per exercise if fatigued; red rest."
+          },
+          {
+            "id": "a22d1-2-4",
+            "name": "Stop",
+            "dosage": "Stop impact for focal or increasing pain, altered gait, or unusual exertion; slow/walk if conversational effort drifts. Check again that evening and next morning."
+          }
+        ]
+      },
+      {
+        "name": "Fuel and log",
+        "items": [
+          {
+            "id": "a22d1-3-1",
+            "name": "Fuel",
+            "dosage": "Normal meals or small carb snack before; 25–40 g protein plus carbohydrate after, water to thirst. Maintain adequate energy even on low-volume days; no forced calorie increase or deficit based on blank logs."
+          },
+          {
+            "id": "a22d1-3-2",
+            "name": "Record",
+            "dosage": "Weights, reps, RPE, actual running minutes and tissue response that evening and next morning."
+          }
+        ]
+      }
+    ]
+  },
+  "w22d2": {
+    "purpose": "A-week speed retention + primary strength",
+    "duration": "AM 25 min default / 35–50 min speed option; PM 35–45 min; 4–6 h apart",
+    "volume": "AM 25 min easy bike default; verified speed option; PM strength",
+    "footwear": "Bike shoes; dry level track or safe turf in familiar trainers/flats, no spikes or ice; stable lifting shoes",
+    "note": "A-week maximum velocity is a distinct stimulus; hills are not a substitute. Defer rather than force it when readiness is unknown.",
+    "blocks": [
+      {
+        "name": "AM speed gate",
+        "items": [
+          {
+            "id": "a22d2-1-1",
+            "name": "Default",
+            "dosage": "25 min easy bike: 5 min gentle + 15 min RPE 2–3 + 5 min gentle. No sprinting on currently documented data."
+          },
+          {
+            "id": "a22d2-1-2",
+            "name": "Eligibility",
+            "dosage": "Only run fast if recent actual regular running, pain-free progressive fast running within 7–14 days, normal Monday next-morning response, and fully green calf/Achilles/foot, hamstring and adductor status are confirmed. Unknown = no fast running."
+          },
+          {
+            "id": "a22d2-1-3",
+            "name": "Warm-up",
+            "dosage": "If eligible: 8–10 min easy jog, 5 min dynamic ankle/hip mobility and marching/drills, 3 × 40 m smooth buildups at about 60/70/80% with walk-back 60–90 sec. Abort if any symptoms or poor mechanics."
+          },
+          {
+            "id": "a22d2-1-4",
+            "name": "Re-entry speed option",
+            "dosage": "2 × 20 m standing accelerations, ~80–85% controlled effort; 3 min full walking/rest recovery. No flying reps if recent high-speed tolerance is unverified."
+          },
+          {
+            "id": "a22d2-1-5",
+            "name": "Full A exposure",
+            "dosage": "Only if a comparable recent acceleration AND flying session was actually tolerated: 3 × 20–30 m accelerations at ~90–95% with 3–4 min full rest, then 2 × flying 20 m (25–35 m progressive build-in, 20 m at ~95–98% relaxed maximum velocity, gradual deceleration), 5–6 min full rest. This replaces re-entry reps; no extra reps or conditioning."
+          },
+          {
+            "id": "a22d2-1-6",
+            "name": "Finish and stop",
+            "dosage": "Walk 5 min to finish. Stop at first focal symptom or altered mechanics, 3–4% timed deterioration from comparable best rep, or loss of relaxation/coordination. If surface unsafe, skip speed. Count all running toward budget."
+          }
+        ]
+      },
+      {
+        "name": "PM primary strength",
+        "items": [
+          {
+            "id": "a22d2-2-1",
+            "name": "Timing and load",
+            "dosage": "4–6 h later, after meals and hydration; reassess AM response. 5 min easy movement and 2–3 ramp sets before first main lifts. Start at 70–80% of latest successful working load, not 1RM, if known; otherwise choose load in warm-up to reach RPE 5–6 (4–5 reps in reserve). No old PR-based loading, failure, grinders or testing; reduce further after a layoff."
+          },
+          {
+            "id": "a22d2-2-2",
+            "name": "Deadlift",
+            "dosage": "2 × 3 @ RPE 5–6, 3 min rest; only with pain-free hinge and known recent lifting tolerance. If verified full strength tolerance and green after speed, cap RPE 7; no increase from last successful load."
+          },
+          {
+            "id": "a22d2-2-3",
+            "name": "Bench press",
+            "dosage": "3 × 5 @ RPE 5–6; 2–3 min rest."
+          },
+          {
+            "id": "a22d2-2-4",
+            "name": "Split squat",
+            "dosage": "2 × 6/side bodyweight or light DB @ RPE 5–6; 90 sec. Omit if lower tissue uncertainty."
+          },
+          {
+            "id": "a22d2-2-5",
+            "name": "Chest-supported row",
+            "dosage": "2 × 8 @ RPE 5–6; 90 sec."
+          },
+          {
+            "id": "a22d2-2-6",
+            "name": "Calf raise",
+            "dosage": "1 × 10/side slow bodyweight; 60 sec; pain-free only."
+          },
+          {
+            "id": "a22d2-2-7",
+            "name": "Reduced option",
+            "dosage": "If lower-body tolerance unverified or amber, omit lower lifts; bench and row 2 sets each @ RPE 5 or rest. Red rest. No other high day."
+          }
+        ]
+      },
+      {
+        "name": "Fuel and log",
+        "items": [
+          {
+            "id": "a22d2-3-1",
+            "name": "Fuel",
+            "dosage": "Normal meal before easy AM; if speed eligible, 30–60 g carbohydrate 1–2 h before. Between sessions carbs plus 25–40 g protein, regular meal/snack before PM, water and sodium to sweat losses."
+          },
+          {
+            "id": "a22d2-3-2",
+            "name": "Record",
+            "dosage": "Actual reps, times if measured, rest, RPE, lift loads and symptoms that evening and next morning."
+          }
+        ]
+      }
+    ]
+  },
+  "w22d3": {
+    "purpose": "Low-impact recovery",
+    "duration": "25–30 min",
+    "volume": "25–30 min bike/elliptical RPE 2–3",
+    "footwear": "Bike shoes or elliptical trainers",
+    "note": "Recovery only, not a replacement hard session.",
+    "blocks": [
+      {
+        "name": "Aerobic recovery",
+        "items": [
+          {
+            "id": "a22d3-1-1",
+            "name": "Session",
+            "dosage": "5 min gentle + 15–20 min RPE 2–3 + 5 min gentle. Low resistance, conversational."
+          },
+          {
+            "id": "a22d3-1-2",
+            "name": "Modification",
+            "dosage": "Amber: 15–20 min gentle bike or rest; red rest. Stop for worsening symptoms or unusual effort. No running, intervals, lifting or make-up work."
+          }
+        ]
+      },
+      {
+        "name": "Fuel and log",
+        "items": [
+          {
+            "id": "a22d3-2-1",
+            "name": "Fuel",
+            "dosage": "Normal meals or small carb snack before; 25–40 g protein plus carbohydrate after, water to thirst. Maintain adequate energy even on low-volume days; no forced calorie increase or deficit based on blank logs."
+          },
+          {
+            "id": "a22d3-2-2",
+            "name": "Record",
+            "dosage": "Minutes, modality, RPE, sleep and Tuesday's next-morning tissue response."
+          }
+        ]
+      }
+    ]
+  },
+  "w22d4": {
+    "purpose": "Controlled subthreshold aerobic",
+    "duration": "25–30 min default; 36–39 min conditional",
+    "volume": "25–30 min easy bike default; verified 2 × 6 min subthreshold",
+    "footwear": "Bike shoes or cushioned trainers on flat dry path/treadmill",
+    "note": "Subthreshold must remain medium, not a second hard day.",
+    "blocks": [
+      {
+        "name": "Aerobic choice",
+        "items": [
+          {
+            "id": "a22d4-1-1",
+            "name": "Default",
+            "dosage": "25–30 min easy bike/elliptical RPE 2–3; no extra running if Dec 18 is sole recent run."
+          },
+          {
+            "id": "a22d4-1-2",
+            "name": "Verified easy run alternative",
+            "dosage": "20–30 min easy RPE 2–3 only if actual recent frequency and budget support it; replace bike."
+          },
+          {
+            "id": "a22d4-1-3",
+            "name": "Subthreshold eligibility",
+            "dosage": "Require actual regular running and comparable controlled aerobic/threshold work over past 7–14 days, normal Tuesday/Wednesday recovery and all-green tissues. Not automatic from a single easy run."
+          },
+          {
+            "id": "a22d4-1-4",
+            "name": "Subthreshold prescription",
+            "dosage": "12–15 min easy warm-up, 2 × 6 min at RPE 5–6 with 2 min easy jog between, 10 min easy cooldown (36–39 min total). Flat route; steady relaxed breathing, no pace target or fast finish."
+          },
+          {
+            "id": "a22d4-1-5",
+            "name": "Stop / regress",
+            "dosage": "If RPE exceeds 6 or breathing/form worsens, end quality and cool down easy; Stop impact for focal or increasing pain, altered gait, or unusual exertion; slow/walk if conversational effort drifts. Check again that evening and next morning. Amber easy bike 15–25 min or rest; red rest. No lifting."
+          }
+        ]
+      },
+      {
+        "name": "Fuel and log",
+        "items": [
+          {
+            "id": "a22d4-2-1",
+            "name": "Fuel",
+            "dosage": "Normal meal before easy option; 30–60 g carbohydrate 1–2 h before quality if eligible, carbs + 25–40 g protein after, water to thirst."
+          },
+          {
+            "id": "a22d4-2-2",
+            "name": "Record",
+            "dosage": "Actual duration, reps, pace/HR/RPE, and tissue response."
+          }
+        ]
+      }
+    ]
+  },
+  "w22d5": {
+    "purpose": "Upper B + easy aerobic",
+    "duration": "55–70 min",
+    "volume": "12 upper sets + 25 min easy bike",
+    "footwear": "Gym shoes; bike shoes or cushioned trainers on flat dry route",
+    "note": "No extra impact simply because Friday feels good.",
+    "blocks": [
+      {
+        "name": "Upper B",
+        "items": [
+          {
+            "id": "a22d5-1-1",
+            "name": "Warm-up and load",
+            "dosage": "5 min easy movement and 2–3 ramp sets before first main lifts. Start at 70–80% of latest successful working load, not 1RM, if known; otherwise choose load in warm-up to reach RPE 5–6 (4–5 reps in reserve). No old PR-based loading, failure, grinders or testing; reduce further after a layoff."
+          },
+          {
+            "id": "a22d5-1-2",
+            "name": "DB shoulder press",
+            "dosage": "2 × 8 @ RPE 5–6; 90 sec."
+          },
+          {
+            "id": "a22d5-1-3",
+            "name": "Neutral pulldown",
+            "dosage": "2 × 8 @ RPE 5–6; 90 sec."
+          },
+          {
+            "id": "a22d5-1-4",
+            "name": "Flat DB press",
+            "dosage": "2 × 10 @ RPE 5–6; 90 sec."
+          },
+          {
+            "id": "a22d5-1-5",
+            "name": "Cable row",
+            "dosage": "2 × 10 @ RPE 5–6; 90 sec."
+          },
+          {
+            "id": "a22d5-1-6",
+            "name": "Rear delt fly",
+            "dosage": "2 × 12–15 @ RPE 5–6; 60 sec."
+          },
+          {
+            "id": "a22d5-1-7",
+            "name": "Curl + pressdown",
+            "dosage": "1 × 12 each @ RPE 5–6; 60 sec."
+          }
+        ]
+      },
+      {
+        "name": "Aerobic choice",
+        "items": [
+          {
+            "id": "a22d5-2-1",
+            "name": "Default",
+            "dosage": "25 min easy bike/elliptical RPE 2–3 immediately after upper."
+          },
+          {
+            "id": "a22d5-2-2",
+            "name": "Verified run option",
+            "dosage": "20–25 min easy only if actual recent frequency and weekly budget support it, Thursday recovery normal and Saturday budget preserved. Replace bike."
+          },
+          {
+            "id": "a22d5-2-3",
+            "name": "Amber/red",
+            "dosage": "One set per lift plus 15 min gentle spin or rest if amber; red rest. Stop impact for focal or increasing pain, altered gait, or unusual exertion; slow/walk if conversational effort drifts. Check again that evening and next morning."
+          }
+        ]
+      },
+      {
+        "name": "Fuel and log",
+        "items": [
+          {
+            "id": "a22d5-3-1",
+            "name": "Fuel",
+            "dosage": "Normal meals or small carb snack before; 25–40 g protein plus carbohydrate after, water to thirst. Maintain adequate energy even on low-volume days; no forced calorie increase or deficit based on blank logs."
+          },
+          {
+            "id": "a22d5-3-2",
+            "name": "Record",
+            "dosage": "Actual lift weights/reps/RPE and aerobic minutes; next-morning response."
+          }
+        ]
+      }
+    ]
+  },
+  "w22d6": {
+    "purpose": "Easy endurance anchor — re-entry",
+    "duration": "20 min default; 40–65 min conditional",
+    "volume": "20 min easy default; verified 40–65 min",
+    "footwear": "Cushioned trainers on flat dry route/treadmill",
+    "note": "Nov 28 is the last documented long run; do not assume prior planned long runs happened.",
+    "blocks": [
+      {
+        "name": "Easy endurance",
+        "items": [
+          {
+            "id": "a22d6-1-1",
+            "name": "Default",
+            "dosage": "20 min easy RPE 2–3, first 5–10 min very gentle; walk breaks if needed. If Monday used 15 min, this reaches 35 min weekly ceiling."
+          },
+          {
+            "id": "a22d6-1-2",
+            "name": "Verified endurance option",
+            "dosage": "40–50 min only if actual comparable easy runs and normal frequency over last 7–14 days are verified; 60–65 min only if a recent comparable ≥60 min run was tolerated. Do not exceed actual recent long-run duration or weekly budget. No pace chasing, hills or fast finish."
+          },
+          {
+            "id": "a22d6-1-3",
+            "name": "Amber/red",
+            "dosage": "20–30 min easy bike or rest if amber; red rest. No second workout."
+          },
+          {
+            "id": "a22d6-1-4",
+            "name": "Stop",
+            "dosage": "Stop impact for focal or increasing pain, altered gait, or unusual exertion; slow/walk if conversational effort drifts. Check again that evening and next morning."
+          }
+        ]
+      },
+      {
+        "name": "Fuel and log",
+        "items": [
+          {
+            "id": "a22d6-2-1",
+            "name": "Fuel",
+            "dosage": "Normal meals and water for short option. For longer option 30–60 g carbs before; optional 30–45 g/h during if needed, water/sodium to conditions; carbs and protein after."
+          },
+          {
+            "id": "a22d6-2-2",
+            "name": "Record",
+            "dosage": "Actual time/distance, HR/RPE and tissue response immediately and next morning."
+          }
+        ]
+      }
+    ]
+  },
+  "w22d7": {
+    "purpose": "Full rest + weekly review",
+    "duration": "All day",
+    "volume": "Full rest",
+    "footwear": "None",
+    "note": "No structured exercise.",
+    "blocks": [
+      {
+        "name": "Rest and review",
+        "items": [
+          {
+            "id": "a22d7-1-1",
+            "name": "Rest",
+            "dosage": "No run, bike, lifting, sprint test or make-up session. Normal daily activity, meals, hydration and sleep."
+          },
+          {
+            "id": "a22d7-1-2",
+            "name": "Log",
+            "dosage": "Enter all completed training, explicit rest days, running minutes/miles, lift loads/RPE, sleep, readiness 1–5 and focal symptoms 0–10."
+          },
+          {
+            "id": "a22d7-1-3",
+            "name": "Next B week",
+            "dosage": "Threshold and hills depend on actual recent tolerance; if records remain sparse or tissues not green, maintain easy re-entry. Hills do not replace A-week max velocity."
+          }
+        ]
+      }
+    ]
+  }
+
 };

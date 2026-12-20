@@ -717,4 +717,70 @@ window.WEEK_PLANS = [
     }
   ]
 }
+,
+{
+  "week": 22,
+  "blockWeekLabel": "AEROBIC REBUILD · A WEEK 9 · DEC 21–27, 2026",
+  "title": "Re-entry and conditional speed retention — A Week 9",
+  "focus": "Provisional A Week 9. Re-establish tolerated running frequency, maintain three reduced lifting exposures, and protect Tuesday as the only potential high day. If Dec 18 is the only actual recent run, use at most 35 min total running (Mon 15 + Sat 20), no speed or subthreshold running, and low-impact aerobic on other days. This is a ceiling, not a quota. If additional actual sessions can be verified, use the conditional alternatives only within the latest comparable completed weekly running minutes and recent single-run duration; count warm-ups, buildups, recoveries and cooldowns. No simultaneous increase in intensity and running volume. No catch-up work.",
+  "statusNote": "Training Log and Daily Log reviewed Dec 20: Dec 18 was the only documented workout Dec 14–20: 4.11 mi in 34:51 (8:29/mi, avg HR 136, max 174, +213 ft); Daily Log rounds to 4.1 mi. Dec 16 AM weight 200.3 lb is not a readiness measure. Other workout fields are blank, not confirmed rest. Dec 11: 39 min bike/row; Dec 3: 6.10 mi in 48:42 (HR 132) plus 20 min bike/row; Nov 30: 6.12 mi in 51:58 (HR 137). Last documented long run Nov 28, 10.01 mi in 83:04, HR 123. No newer completed project report located; recent sprint, threshold, lifting, sleep, readiness and tissue status remain unknown. Do not infer injury or detraining from missing records. The Dec 18 run confirms some impact exposure but not fast-running tolerance or full recovery.",
+  "days": [
+    {
+      "day": "Mon",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper A + short easy run",
+      "detail": "One window; no pre-Tuesday intensity.",
+      "volume": "10 upper sets + 15 min easy run"
+    },
+    {
+      "day": "Tue",
+      "type": "High (conditional)",
+      "status": "Readiness-gated",
+      "title": "A-week speed retention + primary strength",
+      "detail": "Only planned double and only potentially high lower-body day. No flying sprints without verified recent tolerance.",
+      "volume": "AM 25 min easy bike default; verified speed option; PM strength"
+    },
+    {
+      "day": "Wed",
+      "type": "Recovery",
+      "status": "Planned",
+      "title": "Low-impact recovery",
+      "detail": "No running or lifting after Tuesday.",
+      "volume": "25–30 min bike/elliptical RPE 2–3"
+    },
+    {
+      "day": "Thu",
+      "type": "Medium (conditional)",
+      "status": "Readiness-gated",
+      "title": "Controlled subthreshold aerobic",
+      "detail": "One session, no lifting. Default easy if running tolerance is uncertain.",
+      "volume": "25–30 min easy bike default; verified 2 × 6 min subthreshold"
+    },
+    {
+      "day": "Fri",
+      "type": "Low–moderate",
+      "status": "Provisional",
+      "title": "Upper B + easy aerobic",
+      "detail": "One window, upper first; bike default.",
+      "volume": "12 upper sets + 25 min easy bike"
+    },
+    {
+      "day": "Sat",
+      "type": "Aerobic volume",
+      "status": "Readiness-gated",
+      "title": "Easy endurance anchor — re-entry",
+      "detail": "No fast finish; longer only on confirmed actual endurance.",
+      "volume": "20 min easy default; verified 40–65 min"
+    },
+    {
+      "day": "Sun",
+      "type": "Recovery",
+      "status": "Locked",
+      "title": "Full rest + weekly review",
+      "detail": "No catch-up work; review actual data before B week.",
+      "volume": "Full rest"
+    }
+  ]
+}
 ];
